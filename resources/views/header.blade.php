@@ -28,7 +28,7 @@
         </div>
 
         <div class="right_header">
-            <button>Inloggen/registeren</button>
+            <a href="register"><button>Inloggen/registeren</button></a>
         </div>
     </div>
 </body>

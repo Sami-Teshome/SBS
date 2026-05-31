@@ -7,21 +7,20 @@
     <title>Document</title>
 </head>
 <body>
-    @include('header')
-    <div class="register_hier"><h3>Register hier</h3></div>
-    <div class="register">
-        <form action="/register" method="POST" >
-        @csrf
-            Name:
-            <input type="text" name="name" placeholder="name">
-            Email Adress:
-            <input type="text" name="email" placeholder="email">
-            Password:
-            <input type="password" name="password" placeholder="password">
-            <button>Register</button>
+@include('header')
+    @auth
+        
+         <form action="/logout" method="POST">
+            @csrf
+             you re loged in <br>
+            <button>Log Out</button>
         </form>
-        <i><a href="">log in here if you have an acount</a></i>
-    </div>
+       
+    @else
+    <p> you're not logged</p>
+    @endauth
+
+   
     
 </body>
 </html>

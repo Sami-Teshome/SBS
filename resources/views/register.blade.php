@@ -8,5 +8,22 @@
 </head>
 <body>
     @include('header')
+    <div class="register_hier"><h3>Register hier</h3></div>
+    <div class="register">
+        <form action="/register" method="POST" >
+         @csrf
+            Name:
+            <input type="text" name="name" placeholder="name">
+            Email Adress:
+            <input type="text" name="email" placeholder="email">
+            Password:
+            <input type="password" name="password" placeholder="password">
+            <button>Register</button>
+        </form>
+        <i><a href="login">log in here if you have an acount</a></i>
+    </div>
+
+   
+    
 </body>
 </html>

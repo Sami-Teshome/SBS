@@ -27,9 +27,21 @@
             </form>
         </div>
 
-        <div class="right_header">
-            <a href="register"><button>Inloggen/registeren</button></a>
-        </div>
+       <div class="right_header">
+
+    @auth
+        <a href="/profile">
+            <img class="header_profileimg" src="{{ auth()->user()->profile_pic ?? '/default.png' }}" >
+        </a>
+    @endauth
+
+    @guest
+        <a href="/register">
+            <button>Inloggen / registreren</button>
+        </a>
+    @endguest
+
+</div>
     </div>
 </body>
 </html>

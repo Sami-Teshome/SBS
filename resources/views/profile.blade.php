@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    @include('header')
+<div class="profile">
+
+    <div class="left_profile">
+
+        <h3>Account</h3>
+       <button>
+            <i class="fa-regular fa-address-book"></i>
+            <a href="/profile">Profile</a>
+        </button>
+
+        <h3>Verkopen</h3>
+        <button>
+            <i class="fa-brands fa-adversal"></i>
+            <a href="/mijnadvertentie">Mijn Advertentie</a>
+        </button>
+
+        <h3>Kopen</h3>
+        <button>
+            <i class="fa-solid fa-heart"></i>
+            <a href="/favorieten">Favorieten</a>
+        </button>
+
+        <h3>Log Out</h3>
+      <form action="/logout" method="POST">
+            @csrf
+            <button><i class="fa-solid fa-arrow-right-from-bracket"></i>Log Out</button>
+        </form>
+        
+
+    </div>
+
+    <div class="right_profile">
+            <div class="my_profile">
+                <img class="profile_profileimg" src="{{ auth()->user()->profile_pic ?? '/default.png' }}" >
+                <h3>Hey {{ auth()->user()->name }}</h3>
+            </div>
+
+            <div class="user_info">
+                <h3>Name: <span>{{ auth()->user()->name }}</span></h3> 
+                
+                <h3>Email: <span>{{ auth()->user()->email }}</span></h3> 
+
+                <h3>Address: <span>{{ auth()->user()->address }}</span></h3> 
+
+                <h3>Mobile Nr: <span>{{ auth()->user()->phone_number }}</span></h3> 
+                
+                <h3>City: <span>{{ auth()->user()->city }}</span></h3> 
+                
+                <h3>Birthday: <span>{{ auth()->user()->birthday }}</span></h3> 
+            </div>
+
+            <div class="profile_active">
+
+            </div>
+    </div>
+
+    <div class="actions">
+        <h3><strong>Actions</strong></h3>
+        <h1><span><i class="fa-regular fa-pen-to-square"></i>Edit profile</span></h1>
+        <h1><span><i class="fa-solid fa-lock"></i>Change Password</span></h1>
+        <h1><span><i class="fa-regular fa-address-book"></i>Change profile picture</span></h1>
+        <h1><span><i class="fa-solid fa-delete-left"></i>Delete account</span></h1>
+
+        
+    </div>
+
+    <div class="buttom_profile">
+       
+    </div>
+
+</div>
+</body>
+</html>

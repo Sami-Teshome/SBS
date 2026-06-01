@@ -10,11 +10,7 @@
 @include('header')
     @auth
         
-         <form action="/logout" method="POST">
-            @csrf
-             you re loged in <br>
-            <button>Log Out</button>
-        </form>
+         
        
     @else
     <p> you're not logged</p>

@@ -46,17 +46,39 @@
             </div>
 
             <div class="user_info">
-                <h3>Name: <span>{{ auth()->user()->name }}</span></h3> 
-                
-                <h3>Email: <span>{{ auth()->user()->email }}</span></h3> 
+                <h3>Name: 
+                    <span id="nameText">{{ auth()->user()->name }}</span>
+                    <input type="text" id="nameInput" value="{{ auth()->user()->name }}" style="display:none;">
+                </h3> 
+                    
 
-                <h3>Address: <span>{{ auth()->user()->address }}</span></h3> 
+                <h3> Email:
+                <span id="emailText">{{ auth()->user()->email }}</span>
+                <input type="email" id="emailInput" value="{{ auth()->user()->email }}" style="display:none;">
+                </h3>
+                
+                <h3>Address:
+                <span id="addressText">{{ auth()->user()->address }}</span>
+                <input type="text" id="addressInput" value="{{ auth()->user()->address }}" style="display:none;">
+                </h3>
 
-                <h3>Mobile Nr: <span>{{ auth()->user()->phone_number }}</span></h3> 
-                
-                <h3>City: <span>{{ auth()->user()->city }}</span></h3> 
-                
-                <h3>Birthday: <span>{{ auth()->user()->birthday }}</span></h3> 
+                <h3>Mobile Nr:
+                    <span id="phoneText">{{ auth()->user()->phone_number }}</span>
+                    <input type="number" id="phoneInput" value="{{ auth()->user()->phone_number }}" style="display:none;">
+                </h3>
+                    
+                <h3>City:
+                    <span id="cityText">{{ auth()->user()->city }}</span>
+                    <input type="text" id="cityInput" value="{{ auth()->user()->city }}" style="display:none;">
+                </h3>
+                    
+                <h3>Birthday:
+                    <span id="birthdayText">{{ auth()->user()->birthday }}</span>
+                    <input type="date" id="birthdayInput" value="{{ auth()->user()->birthday }}" style="display:none;">
+                </h3> 
+
+                <button type="submit" id="saveBtn" style="display:none;">Save</button>
+
             </div>
 
             <div class="profile_active">
@@ -66,7 +88,9 @@
 
     <div class="actions">
         <h3><strong>Actions</strong></h3>
-        <h1><span><i class="fa-regular fa-pen-to-square"></i>Edit profile</span></h1>
+        <h1 onclick="toggleEdit()">
+            <span><i class="fa-regular fa-pen-to-square"></i>Edit profile</span>
+        </h1>
         <h1><span><i class="fa-solid fa-lock"></i>Change Password</span></h1>
         <h1><span><i class="fa-regular fa-address-book"></i>Change profile picture</span></h1>
         <h1><span><i class="fa-solid fa-delete-left"></i>Delete account</span></h1>

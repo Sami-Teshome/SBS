@@ -73,6 +73,13 @@ body {
     cursor: pointer;
 }
 
+button {
+    padding: 8px;
+    height: 44px;
+    border: 1px solid rgb(111, 111, 111);
+    border-radius: 10px;
+    cursor: pointer;
+}
 button:hover {
     background: rgba(23, 158, 255, 0.617);
     cursor: pointer;
@@ -80,6 +87,7 @@ button:hover {
 button:active {
     background: rgb(23, 158, 255);
 }
+
 input {
     border: 1px solid rgb(111, 111, 111);
     border-radius: 10px;
@@ -134,3 +142,102 @@ input:focus {
     font-weight: bold;
     font-size: 20px;
 }
+
+
+.profile {
+    display: flex;
+    height: 89%;
+    width: 100%;
+}
+
+.left_profile{
+    position: absolute;
+    left: 30px; top: 150px;
+    width: 260px;
+    height: 69%;
+    border-right: 1px solid rgb(111, 111, 111);
+}
+.left_profile h3{
+    font-weight: bold;
+    margin-bottom: 25px; margin-top: 25px;
+}
+.left_profile button {
+    width: 250px;
+}
+
+.right_profile{
+    position: relative;
+    left: 350px; top: 30px;
+    width: 33%;
+    height: 90%;
+    border: 1px solid rgb(111, 111, 111);
+}
+.profile_profileimg {
+    position: relative;
+    top: 20px; left: 45%;
+    width:100px;
+    height: 100px;
+    border-radius:50%;
+}
+.my_profile h3 {
+    position: relative;
+    top: 20px; left: 46%;
+}
+
+.user_info{
+    position: relative;
+     top: 30px;
+}
+.user_info h3{
+    position: relative;
+    padding: 8px;
+    height: 65px;
+    border-top: 1px solid rgb(111, 111, 111);
+    width: 500px;
+    cursor: pointer;
+}
+.user_info span{
+    position: relative;
+    left: 25%; top: 10px;
+    color: gray;
+     
+}
+
+.actions {
+     position: relative;
+    left: 400px; top: 30px;
+    width: 33%;
+    height: 90%;
+    border: 1px solid rgb(111, 111, 111);
+    text-align: center;
+}
+.actions h3 {
+    position: relative;
+    padding: 8px;
+    height: 65px;
+    border-bottom: 1px solid rgb(111, 111, 111);
+    width: 500px;
+    cursor: pointer;
+}
+.actions h1 {
+    position: relative;
+    padding: 8px;
+    height: 65px;
+    top: 50px; left: 10%;
+    border: 1px solid rgb(111, 111, 111);
+    width: 400px;
+    cursor: pointer;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+.actions strong {
+    position: relative;
+    font-weight: bold;
+    top: 10px;
+}
+.actions span {
+    position: relative;
+    font-weight: bold;
+    top: 10px;
+}
+

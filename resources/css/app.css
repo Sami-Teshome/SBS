@@ -91,6 +91,7 @@ button:active {
 input {
     border: 1px solid rgb(111, 111, 111);
     border-radius: 10px;
+    padding: 8px;
 }
 input:focus {
     outline: none;
@@ -175,13 +176,13 @@ input:focus {
 .profile_profileimg {
     position: relative;
     top: 20px; left: 45%;
-    width:100px;
-    height: 100px;
+    width:50px;
+    height: 50px;
     border-radius:50%;
 }
 .my_profile h3 {
     position: relative;
-    top: 20px; left: 46%;
+    top: 20px; left: 43%;
 }
 
 .user_info{
@@ -193,14 +194,26 @@ input:focus {
     padding: 8px;
     height: 65px;
     border-top: 1px solid rgb(111, 111, 111);
-    width: 500px;
+    width: 100%;
     cursor: pointer;
 }
 .user_info span{
     position: relative;
     left: 25%; top: 10px;
-    color: gray;
-     
+    color: gray;  
+}
+.user_info input{
+    position: absolute;
+    left: 25%; top: 10px;
+    border: 1px solid lightgray;
+    color: gray;  
+    width: 60%;
+}
+.user_info button{
+    position: relative;
+    border: 1px solid lightgray;
+    left: 50%;
+
 }
 
 .actions {
@@ -216,7 +229,7 @@ input:focus {
     padding: 8px;
     height: 65px;
     border-bottom: 1px solid rgb(111, 111, 111);
-    width: 500px;
+    width: 100%;
     cursor: pointer;
 }
 .actions h1 {

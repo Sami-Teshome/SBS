@@ -20,3 +20,7 @@ Route::post('/login', [UserController::class, 'login']);
 
 
 Route::post('logout', [UserController::class, 'logout']);
+
+Route::get('/profile', function () {
+    return view('profile');
+});

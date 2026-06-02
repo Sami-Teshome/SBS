@@ -45,41 +45,44 @@
                 <h3>Hey {{ auth()->user()->name }}</h3>
             </div>
 
-            <div class="user_info">
-                <h3>Name: 
-                    <span id="nameText">{{ auth()->user()->name }}</span>
-                    <input type="text" id="nameInput" value="{{ auth()->user()->name }}" style="display:none;">
-                </h3> 
+            <form action="/profile/update" method="POST">
+            @csrf
+                <div class="user_info">
+                    <h3>Name: 
+                        <span id="nameText">{{ auth()->user()->name }}</span>
+                        <input name="profileName" type="text" id="nameInput" value="{{ auth()->user()->name }}" style="display:none;">
+                    </h3> 
+                        
+
+                    <h3> Email:
+                        <span id="emailText">{{ auth()->user()->email }}</span>
+                        <input name="profileEmail" type="email" id="emailInput" value="{{ auth()->user()->email }}" style="display:none;">
+                    </h3>
                     
+                    <h3>Address:
+                        <span id="addressText">{{ auth()->user()->address }}</span>
+                        <input name="profileAddress" type="text" id="addressInput" value="{{ auth()->user()->address }}" style="display:none;">
+                    </h3>
 
-                <h3> Email:
-                <span id="emailText">{{ auth()->user()->email }}</span>
-                <input type="email" id="emailInput" value="{{ auth()->user()->email }}" style="display:none;">
-                </h3>
-                
-                <h3>Address:
-                <span id="addressText">{{ auth()->user()->address }}</span>
-                <input type="text" id="addressInput" value="{{ auth()->user()->address }}" style="display:none;">
-                </h3>
+                    <h3>Mobile Nr:
+                        <span id="phoneText">{{ auth()->user()->phone_number }}</span>
+                        <input name="profileNr" type="number" id="phoneInput" value="{{ auth()->user()->phone_number }}" style="display:none;">
+                    </h3>
+                        
+                    <h3>City:
+                        <span id="cityText">{{ auth()->user()->city }}</span>
+                        <input name="profileCity" type="text" id="cityInput" value="{{ auth()->user()->city }}" style="display:none;">
+                    </h3>
+                        
+                    <h3>Birthday:
+                        <span id="birthdayText">{{ auth()->user()->birthday }}</span>
+                        <input name="profileBirthday" type="date" id="birthdayInput" value="{{ auth()->user()->birthday }}" style="display:none;">
+                    </h3> 
 
-                <h3>Mobile Nr:
-                    <span id="phoneText">{{ auth()->user()->phone_number }}</span>
-                    <input type="number" id="phoneInput" value="{{ auth()->user()->phone_number }}" style="display:none;">
-                </h3>
-                    
-                <h3>City:
-                    <span id="cityText">{{ auth()->user()->city }}</span>
-                    <input type="text" id="cityInput" value="{{ auth()->user()->city }}" style="display:none;">
-                </h3>
-                    
-                <h3>Birthday:
-                    <span id="birthdayText">{{ auth()->user()->birthday }}</span>
-                    <input type="date" id="birthdayInput" value="{{ auth()->user()->birthday }}" style="display:none;">
-                </h3> 
+                    <button type="submit" id="saveBtn" style="display:none;">Save</button>
 
-                <button type="submit" id="saveBtn" style="display:none;">Save</button>
-
-            </div>
+                </div>
+            </form>
 
             <div class="profile_active">
 

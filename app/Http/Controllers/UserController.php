@@ -39,4 +39,19 @@ class UserController extends Controller
         return redirect('/');
     }
 
+    public function updateProfile(Request $request) {
+        $user = auth()->user();
+
+        $user->name = $request->profileName;
+        $user->email = $request->profileEmail;
+        $user->address = $request->profileAddress;
+        $user->phone_number = $request->profileNr;
+        $user->city = $request->profileCity;
+        $user->birthday = $request->profileBirthday;
+
+        $user->save();
+
+        return redirect('/profile');
+    }
+
 }

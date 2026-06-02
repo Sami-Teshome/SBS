@@ -198,7 +198,7 @@ input:focus {
     cursor: pointer;
 }
 .user_info span{
-    position: relative;
+    position: absolute;
     left: 25%; top: 10px;
     color: gray;  
 }

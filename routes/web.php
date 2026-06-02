@@ -24,3 +24,6 @@ Route::post('logout', [UserController::class, 'logout']);
 Route::get('/profile', function () {
     return view('profile');
 });
+
+
+Route::post('/profile/update', [UserController::class, 'updateProfile']);

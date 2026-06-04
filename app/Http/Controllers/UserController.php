@@ -54,4 +54,23 @@ class UserController extends Controller
         return redirect('/profile');
     }
 
+    public function changeProfilePic(Request $request)
+{
+    $request->validate([
+        'changeProfilepic' => 'required|image'
+    ]);
+
+    $user = auth()->user();
+
+    $file = $request->file('changeProfilepic');
+    $filename = time() . '.' . $file->getClientOriginalExtension();
+
+    $file->move(public_path('uploads'), $filename);
+
+    $user->profile_pic = '/uploads/' . $filename;
+    $user->save();
+
+    return back();
+}
+
 }

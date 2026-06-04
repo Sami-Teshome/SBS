@@ -18,13 +18,14 @@ Route::get('/login', function () {
 });
 Route::post('/login', [UserController::class, 'login']);
 
-
 Route::post('logout', [UserController::class, 'logout']);
 
 Route::get('/profile', function () {
     return view('profile');
 });
-
-
 Route::post('/profile/update', [UserController::class, 'updateProfile']);
 Route::post('/change/profilepic', [UserController::class, 'changeProfilePic']);
+
+Route::get('/plaats_ad', function () {
+    return view('plaats_ad');
+});

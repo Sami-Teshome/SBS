@@ -39,10 +39,20 @@
 
     </div>
 
-    <div class="right_profile">
+     <div class="right_profile">
             <div class="my_profile">
                 <img class="profile_profileimg" src="{{ auth()->user()->profile_pic ?? '/default.png' }}" >
-                <h3>Hey {{ auth()->user()->name }}</h3>
+                <div class="pic_profile">
+                <h3>
+                    <form action="/change/profilepic" method="POST" enctype="multipart/form-data">
+                    @csrf
+
+                        <input type="file" name="changeProfilepic">
+
+                        <button type="submit">Save</button>
+                    </form>
+
+                </h3>
             </div>
 
             <form action="/profile/update" method="POST">
@@ -83,12 +93,9 @@
 
                 </div>
             </form>
-
-            <div class="profile_active">
-
-            </div>
     </div>
 
+ </div>
     <div class="actions">
         <h3><strong>Actions</strong></h3>
         <h1 onclick="toggleEdit()">
@@ -100,11 +107,5 @@
 
         
     </div>
-
-    <div class="buttom_profile">
-       
-    </div>
-
-</div>
 </body>
 </html>

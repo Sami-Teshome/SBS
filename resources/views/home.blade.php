@@ -8,15 +8,38 @@
 </head>
 <body>
 @include('header')
-    @auth
-        
-         
-       
-    @else
-    <p> you're not logged</p>
-    @endauth
-
-   
     
+    <div class="under_header">
+        <div class="all_categories">
+            <h3>Alle categorieen</h3>
+        </div>
+
+        <div class="autos">
+            <h3>Autos</h3>
+        </div>
+
+        <div class="kleding">
+            <h3>Kleding</h3>
+        </div>
+
+        <div class="huis_en_wonen">
+            <h3>Huis en Wonen</h3>
+        </div>
+
+        <div class="overige">
+            <h3>Overige</h3>
+        </div>
+
+        @auth
+            <div class="plaats_ad">
+                <a href="/plaats_ad"><h3>Plaats Advertentie</h3></a>
+            </div>
+        @else
+            <div class="plaats_ad">
+                <a href="/register"><h3>Plaats Advertentie</h3></a>
+            </div>
+        @endauth
+    </div>
+         
 </body>
 </html>

@@ -166,28 +166,36 @@ input:focus {
     width: 250px;
 }
 
-.right_profile{
+.right_profile {
     position: relative;
-    left: 350px; top: 30px;
+    margin-left: 350px;
+    margin-top: 30px;
     width: 33%;
     height: 90%;
     border: 1px solid rgb(111, 111, 111);
 }
+
+.my_profile input {
+    position: relative;
+    margin-left: 20px;
+    width: 60%;
+    top: 12px;
+}
+.my_profile button {
+    position: relative;
+    top: 12px;
+}
 .profile_profileimg {
     position: relative;
-    top: 20px; left: 45%;
+    left: 40%; top: 5px;
     width:50px;
     height: 50px;
     border-radius:50%;
 }
-.my_profile h3 {
-    position: relative;
-    top: 20px; left: 43%;
-}
 
 .user_info{
     position: relative;
-     top: 30px;
+    top: 30px;
 }
 .user_info h3{
     position: relative;
@@ -217,9 +225,8 @@ input:focus {
 }
 
 .actions {
-     position: relative;
-    left: 400px; top: 30px;
-    width: 33%;
+    position: relative;
+    width: 33%;top: 50px; left: 5%;
     height: 90%;
     border: 1px solid rgb(111, 111, 111);
     text-align: center;
@@ -238,7 +245,7 @@ input:focus {
     height: 65px;
     top: 50px; left: 10%;
     border: 1px solid rgb(111, 111, 111);
-    width: 400px;
+    width: 80%;
     cursor: pointer;
     margin-bottom: 30px;
     justify-content: center;

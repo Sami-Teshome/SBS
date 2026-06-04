@@ -1,5 +1,5 @@
 window.toggleEdit = function () {
-    const fields = ["name", "email", "address", "phone", "city", "birthday", "save"];
+    const fields = ["name", "email", "address", "phone", "city", "birthday"];
 
     fields.forEach(f => {
         const text = document.getElementById(f + "Text");

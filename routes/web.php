@@ -27,3 +27,4 @@ Route::get('/profile', function () {
 
 
 Route::post('/profile/update', [UserController::class, 'updateProfile']);
+Route::post('/change/profilepic', [UserController::class, 'changeProfilePic']);

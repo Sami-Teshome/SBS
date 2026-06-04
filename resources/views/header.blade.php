@@ -13,7 +13,7 @@
 <body>
     <div class="header">
         <div class="left_header">
-            <h3>SB&S</h3>
+            <a href="/"><h3>SB&S</h3></a>
         </div>
 
         <div class="middle_header">

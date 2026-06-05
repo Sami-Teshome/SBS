@@ -40,6 +40,21 @@
             </div>
         @endauth
     </div>
+
+        <div class="all_ads">
+            @foreach($ads as $ad)
+                <div class="ad">
+                    <img src="/storage/{{ $ad->image }}" width="150">
+                    <div class="ad_info">
+                        <h3 class="ad_title">{{ $ad->title }}</h3>
+                        <p class="ad_price">€{{ $ad->price }}</p>
+                    </div>
+                   
+
+                    
+                </div>
+            @endforeach
+        </div>
          
 </body>
 </html>

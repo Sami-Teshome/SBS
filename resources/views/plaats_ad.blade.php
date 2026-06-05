@@ -11,25 +11,28 @@
 <div class="ads">
     <div> <h3>Wat will je verkopen</h3></div>
     <div class="ads_invullen">
-        <form action="ads" method="POST" enctype="multipart/form-data">
-            <label for="">Naam</label><br>
-            <input type="text" name="name" > <br>
+        <form action="/ads" method="POST" enctype="multipart/form-data">
+            @csrf
+            <h1>Title</h1>
+            <input type="text" name="title" required> <br>
 
-            <label for="">Prijs</label> <br>
-            <input type="number" name="Prijs" > <br>
+            <h1>Prijs</h1>
+            <input type="number" name="price" required> <br>
 
-            <label for="">Categorie</label><br>
-            <select name="categorie" >
-                <option value="autos">Auto's</option>
-                <option value="kleding">Kleding</option>
-                <option value="huisenwonen">Huis en Wonen </option>
+            <h1>Beschrijving</h1>
+            <input type="text" name="description" required><br>
+
+            <h1>Foto</h1>
+            <input type="file" name="image" required> <br>
+
+             <h1>Categorie</h1>
+            <select name="category_id">
+                @foreach($categories as $category)
+                    <option value="{{ $category->id }}">
+                        {{ $category->name }}
+                    </option>
+                @endforeach
             </select> <br>
-
-            <label for="">Foto</label><br>
-            <input type="file" name="foto" > <br>
-
-            <label for="">Beschrijving</label><br>
-            <input type="text" name="beschrijving" ><br>
             
             <button type="submit">Advertentie plaatsen</button>
         </form>

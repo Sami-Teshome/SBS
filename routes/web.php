@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\AdsController;
 use App\Http\Controllers\UserController;
 
 Route::get('/', function () {
@@ -26,6 +27,6 @@ Route::get('/profile', function () {
 Route::post('/profile/update', [UserController::class, 'updateProfile']);
 Route::post('/change/profilepic', [UserController::class, 'changeProfilePic']);
 
-Route::get('/plaats_ad', function () {
-    return view('plaats_ad');
-});
+Route::get('/plaats_ad', [AdsController::class, 'create']);
+Route::post('/ads', [AdsController::class, 'createAd']);
+Route::get('/ads/create', [AdsController::class, 'create']);

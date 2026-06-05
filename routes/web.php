@@ -1,11 +1,14 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Models\Ad;
 use App\Http\Controllers\AdsController;
 use App\Http\Controllers\UserController;
 
 Route::get('/', function () {
-    return view('home');
+    return view('home', [
+        'ads' => Ad::all()
+    ]);
 });
 
 Route::get('/register', function () {

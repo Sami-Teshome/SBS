@@ -20,7 +20,7 @@ Route::post('/register', [UserController::class, 'register']);
 
 Route::get('/login', function () {
     return view('login');
-});
+})->name('login');
 Route::post('/login', [UserController::class, 'login']);
 
 Route::post('logout', [UserController::class, 'logout']);
@@ -35,4 +35,13 @@ Route::get('/plaats_ad', [AdsController::class, 'create']);
 Route::post('/ads', [AdsController::class, 'createAd']);
 Route::get('/ads/create', [AdsController::class, 'create']);
 
-Route::post('/favorites', [FavoriteController::class, 'favorite']);
+Route::get('/detail_page/{id}', function ($id) {
+    return view('detail_page', [
+        'ad' => Ad::with('user')->findOrFail($id)
+    ]);
+});
+
+Route::post('/favorites', [FavoriteController::class, 'favorite'])
+ ->middleware('auth');
+
+ 

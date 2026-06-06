@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\FavoriteController;
 use App\Models\Ad;
 use App\Http\Controllers\AdsController;
 use App\Http\Controllers\UserController;
@@ -33,3 +34,5 @@ Route::post('/change/profilepic', [UserController::class, 'changeProfilePic']);
 Route::get('/plaats_ad', [AdsController::class, 'create']);
 Route::post('/ads', [AdsController::class, 'createAd']);
 Route::get('/ads/create', [AdsController::class, 'create']);
+
+Route::post('/favorites', [FavoriteController::class, 'favorite']);

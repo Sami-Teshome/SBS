@@ -44,6 +44,11 @@
         <div class="all_ads">
             @foreach($ads as $ad)
                 <div class="ad">
+                    <form action="/favorites" method="POST">
+                        @csrf
+                        <input type="hidden" name="ad_id" value="{{ $ad->id }}">
+                        <button><i class="fa-regular fa-heart"></i></button>
+                    </form>
                     <img src="/storage/{{ $ad->image }}" width="150">
                     <div class="ad_info">
                         <h3 class="ad_title">{{ $ad->title }}</h3>

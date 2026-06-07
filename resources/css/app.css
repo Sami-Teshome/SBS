@@ -65,6 +65,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 20px;
 }
 .right_header button {
     padding: 8px;
@@ -470,13 +471,24 @@ input:focus {
 
 }
 .under_detail button {
-    display: flex;
-    justify-content: center;
-    align-items: center;
     position: relative;
     top: 80px; right: 32%;
     border: 1px solid gray;
     width: 170px;
     height: 30px;
 
+}
+
+.search_resultaat {
+    display: flex;
+    border-bottom:  1px solid gray;
+    width: 100%;
+    height: 60px;
+}
+.search_resultaat h2 {
+    position: relative;
+    top: 25px;
+    margin-left: 50px;
+    font-weight: bold;
+    color:  rgb(23, 158, 255);
 }

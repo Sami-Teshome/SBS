@@ -44,4 +44,7 @@ Route::get('/detail_page/{id}', function ($id) {
 Route::post('/favorites', [FavoriteController::class, 'favorite'])
  ->middleware('auth');
 
+ Route::get('/search-products', [AdsController::class, 'search'])
+ ->middleware('auth');
+
  

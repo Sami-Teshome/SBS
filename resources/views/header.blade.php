@@ -17,14 +17,8 @@
         </div>
 
         <div class="middle_header">
-            <form action="search-products" method="get">
-                @csrf
-                <input 
-                    type="text"
-                    name="search"
-                    placeholder="search"
-                    required
-                >
+            <form action="/search-products" method="get">
+                <input type="text" name="search" placeholder="search" required>
                 <button type="submit">Search</button>
             </form>
         </div>

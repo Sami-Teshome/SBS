@@ -37,4 +37,14 @@ class AdsController extends Controller
         'categories' => Category::all()
     ]);
 }
+    public function search(Request $request) {
+
+        $search = $request->search;
+
+        $ads = Ad::where('title', 'like', "%{$search}%")
+            ->orWhere('description', 'like', "%{$search}%")
+            ->get();
+
+        return view('search-results', compact('ads', 'search'));
+    }
 }

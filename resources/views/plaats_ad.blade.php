@@ -35,6 +35,20 @@
             </select> <br>
             
             <button type="submit">Advertentie plaatsen</button>
+    
+                @error('title')
+                    <p class="error_message">{{ $message }}</p>
+                @enderror
+
+                @error('description')
+                    <p class="error_message">{{ $message }}</p>
+                @enderror
+
+                @error('image')
+                    <p class="error_message">{{ $message }}</p>
+                @enderror
+    
+            
         </form>
     </div>
 </div>

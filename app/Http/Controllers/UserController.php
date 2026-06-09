@@ -30,8 +30,12 @@ class UserController extends Controller
 
         if (auth()->attempt(['email' => $incomingFields['loginemail'], 'password' => $incomingFields['loginpassword']])){
             $request->session()->regenerate();
+            return redirect('/');
         }
-        return redirect('/');
+        
+           return back()->withErrors([
+        'login' => 'Wrong email or password.'
+    ]);
      }
 
     public function logout() {

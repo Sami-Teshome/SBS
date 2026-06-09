@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
 use App\Models\Category;
 use App\Models\Ad;
 
@@ -46,5 +47,12 @@ class AdsController extends Controller
             ->get();
 
         return view('search-results', compact('ads', 'search'));
+    }
+
+    public function myAds() {
+
+        $ads = Auth::user()->ads;
+
+        return view('my_ads', compact('ads'));
     }
 }

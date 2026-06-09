@@ -18,7 +18,18 @@
             <input type="text" name="email" placeholder="email">
             Password:
             <input type="password" name="password" placeholder="password">
-            <button>Register</button>
+            <button>Register</button> <br>
+            @error('name')
+                <p class="error_message">{{ $message }}</p>
+            @enderror
+
+            @error('email')
+                <p class="error_message">{{ $message }}</p>
+            @enderror
+
+            @error('password')
+                <p class="error_message">{{ $message }}</p>
+            @enderror
         </form>
         <i><a href="login">log in here if you have an acount</a></i>
     </div>

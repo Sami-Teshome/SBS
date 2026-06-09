@@ -12,11 +12,22 @@
     <div class="register">
         <form action="/login" method="POST" >
          @csrf
+
+           
+
             Email Adress:
             <input type="text" name="loginemail" placeholder="email">
             Password:
             <input type="password" name="loginpassword" placeholder="password">
-            <button>Log In</button>
+            <button>Log In</button> <br>
+
+            @error('loginemail')
+                <p class="error_message">{{ $message }}</p>
+            @enderror
+
+            @error('login')
+                <p class="error_message">{{ $message }}</p>
+            @enderror
         </form>
         <i><a href="register">register here if you dont have an acount</a></i>
     </div>

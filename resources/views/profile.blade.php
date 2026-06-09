@@ -49,7 +49,10 @@
 
                         <input type="file" name="changeProfilepic">
 
-                        <button type="submit">Save</button>
+                        <button type="submit">Save</button> <br>
+                        @error('changeProfilepic')<br>
+                            <p class="error_message">{{ $message }}</p>
+                        @enderror
                     </form>
 
                 </h3>

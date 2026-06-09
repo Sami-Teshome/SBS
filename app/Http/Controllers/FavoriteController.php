@@ -3,7 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use App\Http\Controllers\FavoriteController;
+use Illuminate\Support\Facades\Auth;
 use App\Models\Favorite;
 
 class FavoriteController extends Controller
@@ -16,5 +16,14 @@ class FavoriteController extends Controller
     ]);
 
     return back();
+}
+
+public function ShowFav() {
+
+    $favorites = Favorite::with('ad')
+        ->where('user_id', Auth::id())
+        ->get();
+
+    return view('favorite', compact('favorites'));
 }
 }

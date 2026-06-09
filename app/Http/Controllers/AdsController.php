@@ -11,8 +11,8 @@ class AdsController extends Controller
     public function createAd(Request $request)
 {
     $incomingFields = $request->validate([
-        'title' => ['required', 'min:4', 'max:20'],
-        'description' => ['required', 'min:20', 'max:500'],
+        'title' => ['required', 'min:2', 'max:40'],
+        'description' => ['required', 'min:10',],
         'category_id' => ['required'],
         'price' => ['required', 'numeric'],
         'image' => ['required', 'image'],

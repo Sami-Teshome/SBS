@@ -46,6 +46,7 @@ Route::post('/favorites', [FavoriteController::class, 'favorite'])
 
  Route::get('/search-products', [AdsController::class, 'search'])
  ->middleware('auth');
+Route::get('/my_ads', [AdsController::class, 'myAds']);
 Route::get('/favorite', [FavoriteController::class, 'ShowFav']);
 
  

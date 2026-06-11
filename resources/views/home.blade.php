@@ -11,23 +11,30 @@
     
     <div class="under_header">
         <div class="all_categories">
-            <h3>Alle categorieen</h3>
+            
+            <a href="/"><h3>Alle categorieen</h3></a>
         </div>
 
         <div class="autos">
-            <h3>Autos</h3>
+            <a href="/category/1"><h3>Autos</h3></a>
+            
         </div>
 
         <div class="kleding">
-            <h3>Kleding</h3>
+            <a href="/category/2"><h3>Kleding</h3></a>
+            
         </div>
 
         <div class="huis_en_wonen">
-            <h3>Huis en Wonen</h3>
+            <a href="/category/3"><h3>Fietsen</h3></a>
+            
         </div>
 
         <div class="overige">
-            <h3>Overige</h3>
+            <a href="/category/4"><h3>Huis en Wonen</h3></a>
+        </div>
+        <div class="overige">
+            <a href="/category/4"><h3>Overige</h3></a>
         </div>
 
         @auth

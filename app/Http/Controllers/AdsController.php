@@ -32,12 +32,19 @@ class AdsController extends Controller
     return redirect('/');
 }
 
-    public function create()
+    public function save_category()
 {
     return view('plaats_ad', [
         'categories' => Category::all()
     ]);
 }
+
+    public function category($id) {
+        $ads =Ad::where('category_id', $id)->get();
+
+        return view('home', compact('ads'));
+    }
+
     public function search(Request $request) {
 
         $search = $request->search;

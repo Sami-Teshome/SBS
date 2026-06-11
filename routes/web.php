@@ -32,6 +32,7 @@ Route::post('/profile/update', [UserController::class, 'updateProfile']);
 Route::post('/change/profilepic', [UserController::class, 'changeProfilePic']);
 
 Route::get('/plaats_ad', [AdsController::class, 'create']);
+Route::get('/category/{id}', [AdsController::class, 'category']);
 Route::post('/ads', [AdsController::class, 'createAd']);
 Route::get('/ads/create', [AdsController::class, 'create']);
 

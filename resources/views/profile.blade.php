@@ -13,22 +13,22 @@
     <div class="left_profile">
 
         <h3>Account</h3>
-       <button>
+       <a href="/profile">
             <i class="fa-regular fa-address-book"></i>
-            <a href="/profile">Profile</a>
-        </button>
+            Profile
+        </a>
 
         <h3>Verkopen</h3>
-        <button>
+        <a href="/my_ads">
             <i class="fa-brands fa-adversal"></i>
-            <a href="/mijnadvertentie">Mijn Advertentie</a>
-        </button>
+            Mijn Advertentie
+        </a>
 
         <h3>Kopen</h3>
-        <button>
+       <a href="/favorite">
             <i class="fa-solid fa-heart"></i>
-            <a href="/favorieten">Favorieten</a>
-        </button>
+            Favorieten
+        </a>
 
         <h3>Log Out</h3>
       <form action="/logout" method="POST">
@@ -37,7 +37,7 @@
         </form>
         
 
-    </div>
+     </div>
 
      <div class="right_profile">
             <div class="my_profile">

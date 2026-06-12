@@ -32,6 +32,7 @@ body {
     width:50px;
     height: 50px;
     border-radius:50%;
+    object-fit:cover;
     
 }
 
@@ -286,11 +287,16 @@ button:active {
     border-top: 1px solid rgb(111, 111, 111);
     justify-content: center;
     align-items: center;
+
+}
+.under_header div {
+    flex: 1;
+    height: 100%;
 }
 .under_header h3{
     display: flex;
+    padding-left: 10px;
     cursor: pointer;
-    width: 240px;
     height: 50px;
     justify-content: center;
     align-items: center;
@@ -519,154 +525,6 @@ button:active {
     margin-left: 50px;
     font-weight: bold;
     color:  rgb(23, 158, 255);
-}
-
-.conv_messages{
-    display: flex;
-    width: 100%;
-    height: 86%;
-    justify-content: left;
-    gap: 10px;
-    background-color: rgb(223, 223, 223);
-}
-
-.show_messages {
-    display: flex;
-    border-radius: 10px;
-    width: 95%;
-      padding-top: 30px;
-      margin-top: 10px;
-    flex-direction: column;
-    gap: 5px;
-    background-color: white;
-    border: 1px solid rgb(199, 198, 198);
-    height: 700px;
-    overflow-y: auto;
-}
-
-
-.message_box {
-    max-width: 60%;
-    padding: 8px;
-    border-radius: 10px;
-}
-
-
-.message_box img {
-    width: 25px;
-    display: inline-block;
-    height: 25px;
-    border-radius: 50%;
-    margin-right: 8px;
-}
-
-
-.mine {
-    align-self: flex-end;
-    background: #f5f5f5;
-    margin-right: 30px;
-    border: 1px solid rgb(199, 198, 198);
-}
-
-
-.theirs {
-    align-self: flex-start;
-    background: #979797;
-    margin-left: 30px;
-    border: 1px solid rgb(186, 186, 186);
-}
-
-.conversations {
-    position: relative;
-    top: 10px;
-    display: flex;
-    align-items:     center;
-    width: 30%;
-    font-size: 25px;
-    font-weight: bold;
-    margin-left: 40px;
-    color: white;
-    background-color: white;
-    border: 1px solid rgb(199, 198, 198);
-    height: 86%;
-    border-radius: 10px;
-    flex-direction: column;
-    align-self: flex-start;
-    gap: 10px;
-    height: 500px;
-    overflow-y: auto;
-}
-.conversations_index {
-        position: relative;
-    top: 10px;
-    display: flex;
-    align-items:     center;
-    width: 30%;
-    font-size: 25px;
-    font-weight: bold;
-    margin-left: 40px;
-    color: white;
-    background-color: white;
-    border: 1px solid rgb(199, 198, 198);
-    height: 86%;
-    border-radius: 10px;
-    flex-direction: column;
-    align-self: flex-start;
-    gap: 10px;
-    height: 500px;
-    overflow-y: auto;
-}
-.conversations a {
-    display: flex;
-    position: relative;
-    text-align: center;
-    justify-content: center;
-    align-items: center;
-    width: 95%;
-    height: 80px;
-    border-radius: 10px;
-    background-color: rgb(68, 68, 68);
-    top: 20px;
-    
-}
-.conversations img {
-    position: absolute;
-    top: 24px; left: 20px;
-    width:34px;
-    border-radius: 50%;
-}
-
-.message {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    justify-content: center;
-    align-items: center;
-    
-}
-
-
-
-.send_messages {
-    display: flex;
-    width: 95%;
-    justify-content: center;
-    border-bottom: 1px solid gray;
-    border-left: 1px solid gray;
-    border-right: 1px solid gray;
-   padding-top: 20px;
-    
-}
-
-.send_messages input {
-    width: 400px;
-    font-size: 17px;
-    border: none;
-}
-.send_messages button {
-    scale: 1.2;
-    font-size: 17px;
-    border: none;
 }
 
 

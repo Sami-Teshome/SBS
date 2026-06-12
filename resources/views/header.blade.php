@@ -26,13 +26,17 @@
        <div class="right_header">
 
     @auth
+    <a href="">
+        <i class="fa-solid fa-message"></i>
+    </a>
+
         <a href="/profile">
             <img class="header_profileimg" src="{{ auth()->user()->profile_pic ?? '/default.png' }}" >
         </a>
     @endauth
 
     @guest
-        <a href="/register">
+        <a href="/login">
             <button>Inloggen / registreren</button>
         </a>
     @endguest

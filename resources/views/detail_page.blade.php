@@ -32,10 +32,13 @@
                
                 <img src="{{ $ad->user->profile_pic ?? '/default.png' }}">
                  <p>{{ $ad->user->name}}</p> 
-                 <button>
+                
+            
+                <button type="submit">
                     <i class="fa-solid fa-envelope"></i>
                     Bericht
                  </button>
+            
                 
             </div>
         </div>

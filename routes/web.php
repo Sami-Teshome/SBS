@@ -31,10 +31,10 @@ Route::get('/profile', function () {
 Route::post('/profile/update', [UserController::class, 'updateProfile']);
 Route::post('/change/profilepic', [UserController::class, 'changeProfilePic']);
 
-Route::get('/plaats_ad', [AdsController::class, 'create']);
+Route::get('/plaats_ad', [AdsController::class, 'save_category']);
 Route::get('/category/{id}', [AdsController::class, 'category']);
-Route::post('/ads', [AdsController::class, 'createAd']);
-Route::get('/ads/create', [AdsController::class, 'create']);
+Route::post('/ads', [AdsController::class, 'createAd'])
+->middleware('auth');;
 
 Route::get('/detail_page/{id}', function ($id) {
     return view('detail_page', [
@@ -47,7 +47,12 @@ Route::post('/favorites', [FavoriteController::class, 'favorite'])
 
  Route::get('/search-products', [AdsController::class, 'search'])
  ->middleware('auth');
+
 Route::get('/my_ads', [AdsController::class, 'myAds']);
+
 Route::get('/favorite', [FavoriteController::class, 'ShowFav']);
+
+
+
 
  

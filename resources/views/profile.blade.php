@@ -8,7 +8,27 @@
 </head>
 <body>
     @include('header')
+        <div class="top_profile">
+            <nav>
+                <a href="/profile">
+                    <i class="fa-regular fa-address-book"></i>
+                    Profile
+                </a>
+
+                <a href="/my_ads">
+                    <i class="fa-brands fa-adversal"></i>
+                    Mijn Advertentie
+                </a>
+
+                <a href="/favorite">
+                <i class="fa-solid fa-heart"></i>
+                Favorieten
+            </a>
+
+            </nav>
+    </div>
 <div class="profile">
+
 
     <div class="left_profile">
 
@@ -61,33 +81,33 @@
             <form action="/profile/update" method="POST">
             @csrf
                 <div class="user_info">
-                    <h3>Name: 
+                    <h3 class="user_info_h3"> <strong>Name: </strong>
                         <span id="nameText">{{ auth()->user()->name }}</span>
                         <input name="profileName" type="text" id="nameInput" value="{{ auth()->user()->name }}" style="display:none;">
                     </h3> 
                         
 
-                    <h3> Email:
+                    <h3 class="user_info_h3">  <strong>Email: </strong>
                         <span id="emailText">{{ auth()->user()->email }}</span>
                         <input name="profileEmail" type="email" id="emailInput" value="{{ auth()->user()->email }}" style="display:none;">
                     </h3>
                     
-                    <h3>Address:
+                    <h3 class="user_info_h3">  <strong>Address </strong>
                         <span id="addressText">{{ auth()->user()->address }}</span>
                         <input name="profileAddress" type="text" id="addressInput" value="{{ auth()->user()->address }}" style="display:none;">
                     </h3>
 
-                    <h3>Mobile Nr:
+                    <h3 class="user_info_h3"> <strong>Mobile NR: </strong>
                         <span id="phoneText">{{ auth()->user()->phone_number }}</span>
                         <input name="profileNr" type="number" id="phoneInput" value="{{ auth()->user()->phone_number }}" style="display:none;">
                     </h3>
                         
-                    <h3>City:
+                    <h3 class="user_info_h3"><strong>City: </strong>
                         <span id="cityText">{{ auth()->user()->city }}</span>
                         <input name="profileCity" type="text" id="cityInput" value="{{ auth()->user()->city }}" style="display:none;">
                     </h3>
                         
-                    <h3>Birthday:
+                    <h3 class="user_info_h3"><strong>Birthday:</strong>
                         <span id="birthdayText">{{ auth()->user()->birthday }}</span>
                         <input name="profileBirthday" type="date" id="birthdayInput" value="{{ auth()->user()->birthday }}" style="display:none;">
                     </h3> 
@@ -105,7 +125,7 @@
             <span><i class="fa-regular fa-pen-to-square"></i>Edit profile</span>
         </h1>
         <h1><span><i class="fa-solid fa-lock"></i>Change Password</span></h1>
-        <h1><span><i class="fa-regular fa-address-book"></i>Change profile picture</span></h1>
+        <h1><span><i class="fa-regular fa-address-book"></i>profile picture</span></h1>
         <h1><span><i class="fa-solid fa-delete-left"></i>Delete account</span></h1>
 
         

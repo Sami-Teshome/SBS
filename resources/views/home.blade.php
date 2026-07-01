@@ -8,11 +8,60 @@
 </head>
 <body>
 @include('header')
+<div class="overlay"></div>
+<div class="hamburger_menu"> 
     
+     <button class="hamburger">☰</button>
+
+            <nav class="menu">
+                <div class="top_menu">
+                     <a href="/">SB&S</a>
+                    <button class="close_menu">☰</button>
+                   
+                </div>
+                <div class="all_categories">
+                    
+                    <a href="/"><h3><i class="fa-solid fa-border-all"></i>Alle</h3></a>
+                </div>
+
+                <div class="autos">
+                    <a href="/category/1"><h3><i class="fa-solid fa-car"></i>Autos</h3></a>
+                    
+                </div>
+
+                <div class="kleding">
+                    <a href="/category/2"><h3><i class="fa-solid fa-shirt"></i>Kleding</h3></a>
+                    
+                </div>
+
+                <div class="huis_en_wonen">
+                    <a href="/category/3"><h3><i class="fa-solid fa-bicycle"></i>Fietsen</h3></a>
+                    
+                </div>
+
+                <div class="overige">
+                    <a href="/category/4"><h3><i class="fa-solid fa-house-user"></i>Wonen</h3></a>
+                </div>
+                <div class="overige">
+                    <a href="/category/4"><h3><i class="fa-regular fa-lightbulb"></i>Overige</h3></a>
+                </div>
+
+                @auth
+                    <div class="plaats_ad">
+                        <a href="/plaats_ad"><h3><i class="fa-brands fa-adversal"></i>Plaats ad </h3></a>
+                    </div>
+                @else
+                    <div class="plaats_ad">
+                        <a href="/register"><h3><i class="fa-brands fa-adversal"></i>Plaats ad</h3></a>
+                    </div>
+                @endauth
+            </nav>
+    </div>
     <div class="under_header">
+
         <div class="all_categories">
             
-            <a href="/"><h3>Alle categorieen</h3></a>
+            <a href="/"><h3>Alle</h3></a>
         </div>
 
         <div class="autos">
@@ -31,7 +80,7 @@
         </div>
 
         <div class="overige">
-            <a href="/category/4"><h3>Huis en Wonen</h3></a>
+            <a href="/category/4"><h3>Wonen</h3></a>
         </div>
         <div class="overige">
             <a href="/category/4"><h3>Overige</h3></a>
@@ -39,13 +88,15 @@
 
         @auth
             <div class="plaats_ad">
-                <a href="/plaats_ad"><h3>Plaats Advertentie</h3></a>
+                <a href="/plaats_ad"><h3>Plaats </h3></a>
             </div>
         @else
             <div class="plaats_ad">
-                <a href="/register"><h3>Plaats Advertentie</h3></a>
+                <a href="/register"><h3>Plaats</h3></a>
             </div>
         @endauth
+
+       
     </div>
 
         <div class="all_ads">

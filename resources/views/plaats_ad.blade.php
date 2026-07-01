@@ -34,7 +34,7 @@
                 @endforeach
             </select> <br>
             
-            <button type="submit">Advertentie plaatsen</button>
+            <button type="submit">plaats</button>
     
                 @error('title')
                     <p class="error_message">{{ $message }}</p>

@@ -8,6 +8,7 @@
 </head>
 <body>
 @include('header')
+<div class="mijn_ads">
          <div class="left_profile">
 
         <h3>Account</h3>
@@ -40,11 +41,6 @@
         <div class="fav_ads">
             @foreach($ads as $ad)
                 <div class="ad">
-                     <form action="/favorites" method="POST">
-                            @csrf
-                            <input type="hidden" name="ad_id" value="{{ $ad->id }}">
-                            <button><i class="fa-regular fa-heart"></i></button>
-                        </form>
                     <a href="/detail_page/{{ $ad->id }}">
                         <img src="/storage/{{ $ad->image }}" width="150">
                         <div class="ad_info">
@@ -55,5 +51,6 @@
                 </div>
             @endforeach
         </div>
+</div>
 </body>
 </html>

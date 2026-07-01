@@ -22,10 +22,11 @@ body {
 .header{
     display: flex;
     justify-content: space-between;
-    padding: 10px; padding-top: 25px;
+    padding: 10px;
     height: 80px;
     width: 100%;
     background-color: rgb(255, 255, 255);
+    border-bottom: 1px solid gray;
 }
 .header_profileimg {
     margin-right: 20px;
@@ -38,10 +39,10 @@ body {
 
 .left_header{
     display: flex;
+    flex: 1;
     position: relative;
-    left: 50px; 
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 20px;
     font-weight: bold;
@@ -49,20 +50,26 @@ body {
 
 .middle_header {
     display: flex;
-    gap: 10px;
-    justify-content: center;
     align-items: center;
+    flex: 3;
+}
+.middle_header form{
+    display: flex;
+   width: 100%;
+   justify-content: center;
 }
 .middle_header input {
     padding: 8px;
-    width: 400px;
+    width: 60%;
     border: 1px solid rgb(111, 111, 111);
     border-radius: 10px;
 }
 .middle_header button {
+    width: 50px;
     padding: 8px;
     border: 1px solid rgb(111, 111, 111);
-    border-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
     cursor: pointer;
 }
 
@@ -75,7 +82,6 @@ body {
 .right_header button {
     padding: 8px;
     border: 1px solid rgb(111, 111, 111);
-    border-radius: 10px;
     cursor: pointer;
 }
 
@@ -83,7 +89,6 @@ button {
     padding: 8px;
     height: 44px;
     border: 1px solid rgb(111, 111, 111);
-    border-radius: 10px;
     cursor: pointer;
 }
 button:hover {
@@ -155,15 +160,43 @@ input:focus {
 
 .profile {
     display: flex;
+    gap: 20px;
     height: 89%;
     width: 100%;
 }
 
+.top_profile {
+    display: none;
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    border-bottom: 1px solid gray;
+    margin-bottom: 10px;
+}
+.top_profile a{
+    display: flex;
+    flex: 1;
+    width: 100%;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    
+}
+.top_profile nav{
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
 .left_profile{
-    position: absolute;
-    left: 30px; top: 150px;
-    width: 17%;
-    height: 69%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left: 0;
+    top: 0;
+    width: 250px;
     border-right: 1px solid rgb(111, 111, 111);
 }
 .left_profile h3{
@@ -186,11 +219,12 @@ button:active {
 }
 
 .right_profile {
+    display: flex;
     position: relative;
-    margin-left: 350px;
-    margin-top: 30px;
-    width: 33%;
-    height: 90%;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    height: 100%;
     border: 1px solid rgb(111, 111, 111);
 }
 
@@ -198,55 +232,62 @@ button:active {
     position: relative;
     margin-left: 20px;
     width: 60%;
-    top: 12px;
-}
-.my_profile button {
-    position: relative;
-    top: 12px;
 }
 .profile_profileimg {
     position: relative;
     left: 40%; top: 5px;
+    margin-bottom: 10px;
     width:50px;
     height: 50px;
+    object-fit: cover;
     border-radius:50%;
 }
 
 .user_info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     position: relative;
     top: 30px;
 }
-.user_info h3{
+.user_info_h3 {
+    display: flex;
+    align-items: center;
     position: relative;
     padding: 8px;
     height: 65px;
     border-top: 1px solid rgb(111, 111, 111);
     width: 100%;
     cursor: pointer;
+    overflow-x: auto;
 }
 .user_info span{
     position: absolute;
-    left: 25%; top: 10px;
-    color: gray;  
+    left: 25%; 
+    color: rgb(1, 1, 1);  
+    margin-left: 10px;
 }
 .user_info input{
-    position: absolute;
-    left: 25%; top: 10px;
     border: 1px solid lightgray;
     color: gray;  
-    width: 60%;
+}
+.user_info strong{
+   width: 80px;
+   color: rgb(0, 0, 0);
 }
 .user_info button{
     position: relative;
     border: 1px solid lightgray;
-    left: 50%;
+    width: 70px;
 
 }
 
 .actions {
+    display: flex;
+    flex-direction: column;
     position: relative;
-    width: 33%;top: 50px; left: 5%;
-    height: 90%;
+    height: 100%;
+    flex: 1;
     border: 1px solid rgb(111, 111, 111);
     text-align: center;
 }
@@ -280,11 +321,16 @@ button:active {
     top: 10px;
 }
 
+.mijn_ads {
+     display: flex;
+    height: 89%;
+    width: 100%;
+}
+
 .under_header {
     display: flex;
     width: 100%;
     height: 50px;
-    border-top: 1px solid rgb(111, 111, 111);
     justify-content: center;
     align-items: center;
 
@@ -301,6 +347,8 @@ button:active {
     justify-content: center;
     align-items: center;
     border-radius: 5px;
+    
+   
 
 }
 .under_header h3:hover  {
@@ -315,7 +363,6 @@ button:active {
 .ads {
     display: flex;
     width: 100%;
-    height: 89%;
     justify-content: center;
     align-items: center;
     flex-direction: column;
@@ -323,34 +370,46 @@ button:active {
 }
 .ads h3 {
     position: relative;
-    top: -27px;
+    padding-bottom: 30px;
     font-weight: bold;
     font-size: 20px;
 }
 .ads_invullen {
     position: relative;
     display: flex;
+    width: 500px;
     align-items: center;
     flex-direction: column;
-    width: 33%;
-    max-height: 100%;
+    
+}
+.ads_invullen form{
+    display: flex;
+    max-width: 500px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     border: 1px solid rgb(149, 149, 149);
+
 }
 .ads_invullen h1 {
-    margin-top: 25px; margin-left: 20px;
+    position: relative;
+    right: 35%;
+     margin-left: 20px;
+
 }
 .ads_invullen input {
-    width: 100%;
+    width: 90%;
 }
 .ads_invullen button {
-    margin-left: 25%;
+    width: 100px;
+    border-radius: 9px;
+
 }
 .ads_invullen select {
     border: 1px solid rgb(111, 111, 111);
     border-radius: 10px;
     padding: 8px;
-    width: 100%;
-    margin-bottom: 30px;
+    width: 90%;
 }
 
 .all_ads {
@@ -359,6 +418,7 @@ button:active {
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
     gap: 20px;
     padding: 24px;
+    top: 40px;
     width: 100%;
     height: 280px;
 }
@@ -368,7 +428,6 @@ button:active {
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
     gap: 20px;
     padding: 24px;
-    left: 10%;
     width: 79%;
     height: 280px;
 }
@@ -424,35 +483,34 @@ button:active {
     margin-top: 30px;
 }
 
-.detail{
-    display: flex;
+.detail {
+    display: grid;
     width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     overflow-x: hidden;
-    flex: 1;
-    
+    place-items: center;
 }
 
-.left_detail{
+.left_detail {
     display: flex;
-    width: 500px;
+    flex-direction: column;
+    position: relative;
 }
+
 .left_detail img {
-    margin-top:30px ;
-    margin-left:30px ;
-    width: 400px;
-    height: 400px;
-    border-radius: 50px;
-    object-fit: cover;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 40px;
+    height: auto;
 }
 .left_detail p {
    position: relative;
    top: 460px; right: 380px;
    font-size: 12px;
 }
-.right_detail{
+.right_detail {
     display: flex;
     flex-direction: column;
-    flex: 1;
 }
 .right_detail form{
     margin-bottom:50px ;
@@ -494,7 +552,8 @@ button:active {
 .under_detail img {
     width:50px;
     height: 50px;
-    border-radius:50%;
+    border-radius:25px;
+    object-fit: cover;
 }
 .under_detail p {
     margin-top: 10px;
@@ -526,5 +585,158 @@ button:active {
     font-weight: bold;
     color:  rgb(23, 158, 255);
 }
+
+
+.hamburger_menu {
+    display: none;
+    width: 100%;
+  position: absolute;
+    height: 100%;
+}
+.hamburger_menu.active {
+    top: 0;
+}
+.hamburger {
+    display: none;
+    font-size: 30px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    position: relative;
+}
+
+.top_menu {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid gray;
+}
+.close_menu {
+    display: flex;
+    position: relative;
+    border: none;
+    color: black;
+}
+.top_menu a{
+    display: flex;
+    align-items: center;
+    position: relative;
+    left: 10px;
+    color: rgb(0, 0, 0);
+    flex: 1;
+}
+.menu {
+    position: absolute;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 2px;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    z-index: 111;
+    width: 40%;
+    background-color: #f6f6f6;
+    height: 100%;
+     min-width: 200px;
+}
+.menu i{ 
+    font-size: 14px;
+    margin-right: 10px;
+}
+.menu h3{
+    display: flex;
+    position: relative;
+    top: 10px; left: 30px;
+    color: black;
+    align-items: center;
+    width: 140px;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5); /* 50% black */
+    opacity: 0;
+    visibility: hidden;
+    display: none;
+    transition: 0.3s;
+    z-index: 99;
+}
+
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .under_header {
+        display: none;
+    }
+    .hamburger_menu {
+        display: block;
+    }
+    .hamburger {
+        display: flex;
+        align-items: center;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .left_profile {
+        display: none;
+    }
+    .right_profile {
+        margin-left: 20px;
+    }
+    .top_profile {
+        display: flex;
+    }
+    .actions {
+        display: flex;
+        flex: none;
+        width: 110px;
+        margin-right: 20px;
+    }
+    .actions h1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border: none;
+        border-bottom: 1px solid gray;
+        border-top: 1px solid gray;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
 
 

@@ -19,7 +19,7 @@
         <div class="middle_header">
             <form action="/search-products" method="get">
                 <input type="text" name="search" placeholder="search" required>
-                <button type="submit">Search</button>
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
             </form>
         </div>
 
@@ -37,7 +37,7 @@
 
     @guest
         <a href="/login">
-            <button>Inloggen / registreren</button>
+            <button>log in</button>
         </a>
     @endguest
 
